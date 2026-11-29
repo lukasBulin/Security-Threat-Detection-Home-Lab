@@ -274,8 +274,3 @@ Successfully developed a security monitoring environment capable of:
 - Centralizing security telemetry in a SIEM platform
 
 This project demonstrates practical experience with SOC operations, threat detection, investigation workflows, and security monitoring.
-
-## Supporting Documentation
-
-- [SSH Brute-Force Lab Documentation](SSH_Brute_Force.pdf)
-- [pfSense Integration Documentation](Pfsense_integration.pdf)
